@@ -1,0 +1,68 @@
+{
+  "eventos": [
+    {
+      "id": "reuniao-2026-10-29",
+      "tipo": "Comissão Intersetorial",
+      "titulo": "Sistematização do diagnóstico e planejamento intersetorial",
+      "periodo": "29/10/2026",
+      "data": "2026-10-29",
+      "local": "Auditório da SME",
+      "horario": "9h às 12h30",
+      "descricao": "Discussão sobre integração das bases municipais, evidências territoriais e organização da minuta do PMPI.",
+      "capa": "assets/memoria/reunioes/2026-10-29/foto-01.webp",
+      "imagens": [
+        "assets/memoria/reunioes/2026-10-29/foto-01.webp",
+        "assets/memoria/reunioes/2026-10-29/foto-02.webp",
+        "assets/memoria/reunioes/2026-10-29/foto-03.webp",
+        "assets/memoria/reunioes/2026-10-29/foto-04.webp",
+        "assets/memoria/reunioes/2026-10-29/foto-05.webp",
+        "assets/memoria/reunioes/2026-10-29/foto-06.webp"
+      ],
+      "total_imagens": 6,
+      "documentos": [
+        {
+          "titulo": "Ler síntese pública da reunião",
+          "url": "memoria-reuniao-2026-10-29.html"
+        }
+      ],
+      "encaminhamentos": [
+        "Preparar a minuta descritiva e disponibilizar versões parciais no Drive — Desenvolvimento Social (Alice).",
+        "Organizar bases, gráficos e mapas — Educação (Manoel).",
+        "Disponibilizar PPA e planilhas estruturadas; revisar e priorizar propostas — setores participantes.",
+        "Revisar insumos na reunião de novembro; horizonte de conclusão do Plano: junho de 2027."
+      ]
+    },
+    {
+      "id": "reuniao-2026-11-26",
+      "tipo": "Comissão Intersetorial",
+      "titulo": "Apresentação do Observatório e organização do monitoramento",
+      "periodo": "26/11/2026",
+      "data": "2026-11-26",
+      "local": "Sala de Reunião da Secretaria de Educação",
+      "horario": "9h30 às 13h",
+      "descricao": "Apresentação do diagnóstico e do Observatório, discussão da consulta pública e planejamento do acompanhamento intersetorial.",
+      "capa": "assets/memoria/reunioes/2026-11-26/foto-01.webp",
+      "imagens": [
+        "assets/memoria/reunioes/2026-11-26/foto-01.webp",
+        "assets/memoria/reunioes/2026-11-26/foto-02.webp",
+        "assets/memoria/reunioes/2026-11-26/foto-03.webp",
+        "assets/memoria/reunioes/2026-11-26/foto-04.webp",
+        "assets/memoria/reunioes/2026-11-26/foto-05.webp"
+      ],
+      "total_imagens": 5,
+      "documentos": [
+        {
+          "titulo": "Ler síntese pública da reunião",
+          "url": "memoria-reuniao-2026-11-26.html"
+        }
+      ],
+      "encaminhamentos": [
+        "Disponibilizar links e síntese dos dados — Educação (Manoel).",
+        "Validar e encaminhar dados de atendimento — Saúde, Educação e Pessoa com Deficiência.",
+        "Finalizar diagnóstico até dezembro; encontro virtual de revisão e validação proposto para janeiro.",
+        "Preparar divulgação da consulta pública, calendário e capacitação — Comissão e setores envolvidos.",
+        "Dar continuidade à minuta descritiva — Desenvolvimento Social (Alice)."
+      ]
+    }
+  ]
+}
