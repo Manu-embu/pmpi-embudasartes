@@ -1,0 +1,22 @@
+/* Sprint 8.8.1: componentes isolados, sem alterar o estilo dos painéis */
+.pmpi-institucional{background:#173d50;color:#fff;border-bottom:4px solid transparent;border-image:linear-gradient(90deg,#288348 33.33%,#efc230 33.33%,#efc230 66.66%,#c93836 66.66%) 1;position:relative;z-index:500}
+.pmpi-institucional *,.pmpi-rodape-institucional *{box-sizing:border-box}
+.pmpi-institucional .pmpi-wrap,.pmpi-rodape-institucional .pmpi-wrap{max-width:1180px;margin:auto;padding:16px 20px}
+.pmpi-brand{display:flex;align-items:center;gap:14px;color:white!important;text-decoration:none!important;width:fit-content}
+.pmpi-brand img{width:54px;height:60px;object-fit:contain;background:white;border-radius:8px;padding:4px}
+.pmpi-brand strong{display:block;font-size:clamp(17px,2.5vw,25px);line-height:1.25;color:#fff}
+.pmpi-brand small{display:block;font-size:12px;color:#e4edf1;line-height:1.5}
+.pmpi-brand .pmpi-org{color:#ffe2a1;letter-spacing:.08em;font-weight:700;font-size:10px}
+.pmpi-institucional .pmpi-nav{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:14px;align-items:center}
+.pmpi-nav>a,.pmpi-nav summary{color:white!important;font-size:14px;display:block;padding:8px 10px;border-radius:6px;cursor:pointer;text-decoration:none}
+.pmpi-nav>a:hover,.pmpi-nav summary:hover,.pmpi-nav details[open] summary{background:#285467}
+.pmpi-nav details{position:relative}.pmpi-nav summary{display:list-item;list-style-position:inside}
+.pmpi-nav .pmpi-dropdown{position:absolute;top:100%;left:0;min-width:245px;background:white;border:1px solid #cddce3;border-radius:8px;box-shadow:0 8px 20px #173d5033;padding:6px;z-index:510}
+.pmpi-nav .pmpi-dropdown a{display:block;padding:9px;color:#173d50!important;font-size:14px;text-decoration:none;border-radius:4px;line-height:1.35}
+.pmpi-nav .pmpi-dropdown a:hover,.pmpi-nav .pmpi-dropdown a[aria-current=page]{background:#e8f1f3}
+.pmpi-nav [aria-current=page]{text-decoration:underline;font-weight:700}
+.pmpi-institucional :focus-visible,.pmpi-rodape-institucional :focus-visible{outline:3px solid #f2bf4a;outline-offset:2px}
+.pmpi-rodape-institucional{background:#173d50;color:#e4edf1;border-top:4px solid #2f7d62;margin-top:0;font-size:14px}
+.pmpi-rodape-institucional strong{color:white}.pmpi-rodape-institucional a{color:#fff;text-decoration:underline;overflow-wrap:anywhere}.pmpi-rodape-institucional address{font-style:normal;margin:8px 0}.pmpi-rodape-institucional p{margin:8px 0}
+.pmpi-rodape-institucional .pmpi-footgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.pmpi-rodape-institucional .pmpi-footnote{border-top:1px solid #426576;padding-top:12px;font-size:12px}
+@media(max-width:720px){.pmpi-institucional .pmpi-nav{display:grid;grid-template-columns:1fr 1fr;gap:4px}.pmpi-nav .pmpi-dropdown{position:static;min-width:0}.pmpi-brand img{width:44px;height:50px}.pmpi-rodape-institucional .pmpi-footgrid{grid-template-columns:1fr}.pmpi-nav details{min-width:0}}
