@@ -1,4 +1,96 @@
 {
-  "versao": "8.8.1.5.1",
-  "producoes": []
+  "versao": "8.8.1.5.2",
+  "producoes": [
+    {
+      "id": "VIS-2025-R02-01",
+      "unidade": "EM João Antonio",
+      "tema": "Lazer",
+      "categoria": "Fotografias do território",
+      "titulo": "Espaço de lazer no bairro",
+      "descricao": "Registro de um espaço de terra com estrutura de campo.",
+      "ano": 2025,
+      "fonte": "Escuta infantil SME 2025 • formulário escolar, linha 2, imagem 1",
+      "imagem": "assets/infancias/escuta-2025-r02-01.webp",
+      "alt": "Registro de um espaço de terra com estrutura de campo.",
+      "publicacao": "aprovada"
+    },
+    {
+      "id": "VIS-2025-R08-02",
+      "unidade": "EM Mikio Umeda",
+      "tema": "Lazer",
+      "categoria": "Desenhos e produções",
+      "titulo": "Desenho sobre lazer",
+      "descricao": "Produção gráfica enviada pela unidade.",
+      "ano": 2025,
+      "fonte": "Escuta infantil SME 2025 • formulário escolar, linha 8, imagem 2",
+      "imagem": "assets/infancias/escuta-2025-r08-02.webp",
+      "alt": "Produção gráfica enviada pela unidade.",
+      "publicacao": "aprovada"
+    },
+    {
+      "id": "VIS-2025-R09-01",
+      "unidade": "EM Pau Brasil",
+      "tema": "Lazer",
+      "categoria": "Fotografias do território",
+      "titulo": "Campo de futebol",
+      "descricao": "Registro de campo de futebol cercado.",
+      "ano": 2025,
+      "fonte": "Escuta infantil SME 2025 • formulário escolar, linha 9, imagem 1",
+      "imagem": "assets/infancias/escuta-2025-r09-01.webp",
+      "alt": "Registro de campo de futebol cercado.",
+      "publicacao": "aprovada"
+    },
+    {
+      "id": "VIS-2025-R22-06",
+      "unidade": "NEI Capuava",
+      "tema": "Educação",
+      "categoria": "Fotografias do território",
+      "titulo": "Espaço de brincar",
+      "descricao": "Registro de área externa com brinquedos.",
+      "ano": 2025,
+      "fonte": "Escuta infantil SME 2025 • formulário escolar, linha 22, imagem 6",
+      "imagem": "assets/infancias/escuta-2025-r22-06.webp",
+      "alt": "Registro de área externa com brinquedos.",
+      "publicacao": "aprovada"
+    },
+    {
+      "id": "VIS-2025-R19-11",
+      "unidade": "Creche Madre Tereza",
+      "tema": "Meio ambiente",
+      "categoria": "Fotografias do território",
+      "titulo": "Conservação ambiental",
+      "descricao": "Conjunto de fotografias de vegetação e resíduos próximos à via.",
+      "ano": 2025,
+      "fonte": "Escuta infantil SME 2025 • formulário escolar, linha 19, imagem 11",
+      "imagem": "assets/infancias/escuta-2025-r19-11.webp",
+      "alt": "Conjunto de fotografias de vegetação e resíduos próximos à via.",
+      "publicacao": "aprovada"
+    },
+    {
+      "id": "VIS-2025-R07-01",
+      "unidade": "EM João Antonio",
+      "tema": "Segurança",
+      "categoria": "Fotografias do território",
+      "titulo": "Registro de deslocamento",
+      "descricao": "Fotografia de uma via vista do interior de um veículo.",
+      "ano": 2025,
+      "fonte": "Escuta infantil SME 2025 • formulário escolar, linha 7, imagem 1",
+      "imagem": "assets/infancias/escuta-2025-r07-01.webp",
+      "alt": "Fotografia de uma via vista do interior de um veículo.",
+      "publicacao": "aprovada"
+    },
+    {
+      "id": "VIS-2025-R11-17",
+      "unidade": "EM Jatobá",
+      "tema": "Trânsito",
+      "categoria": "Desenhos e produções",
+      "titulo": "Desenho sobre trânsito",
+      "descricao": "Produção gráfica com representação de via e elementos de trânsito.",
+      "ano": 2025,
+      "fonte": "Escuta infantil SME 2025 • formulário escolar, linha 11, imagem 17",
+      "imagem": "assets/infancias/escuta-2025-r11-17.webp",
+      "alt": "Produção gráfica com representação de via e elementos de trânsito.",
+      "publicacao": "aprovada"
+    }
+  ]
 }
