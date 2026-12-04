@@ -1,20 +1,22 @@
 /* Sprint 8.8.1 — identidade visual progressiva; não altera dados nem permissões */
 (() => {
 'use strict';
+const script=document.currentScript;
 function init(){
  if(document.querySelector('.pmpi-institucional')) return;
- const script=document.querySelector('script[src$="js/institucional.js"]');
+
  if(!script) return;
  const root=new URL('../',script.src);
  const url=p=>new URL(p,root).href;
  const current=location.pathname.replace(/\/$/,'/index').replace(/\.html$/,'');
- const groups=[['Diagnóstico',[['Diagnóstico geral','diagnostico.html'],['Proteção de direitos','diagnostico-protecao.html'],['Inteligência territorial','centro-inteligencia.html']]],['Territórios',[['Atlas territorial','mapa.html'],['Bairros','bairros.html'],['Territórios CRAS','territorios.html'],['Rede da primeira infância','rede-primeira-infancia.html'],['Rede de educação infantil','rede-educacao-infantil.html'],['Catálogo de dados','catalogo-dados.html'],['Banco territorial','banco-territorial.html']]],['Planejamento',[['Matriz de ações e metas','matriz-acoes-metas.html'],['Alinhamento PMPI × PPA','ppa-alinhamento.html'],['ODS e metas','ods-metas.html'],['Planejamento e orçamento','planejamento-orcamento.html']]],['Participação',[['Escutas e participação','participacao.html'],['Consulta pública','consulta-publica.html']]],['Governança',[['Memória e governança','memoria-governanca.html'],['Matriz de conformidade','conformidade-pmpi.html'],['Status da plataforma','status-plataforma.html']]]];
+ const groups=[['Diagnóstico',[['Diagnóstico geral','diagnostico.html'],['Proteção de direitos','diagnostico-protecao.html'],['Diagnóstico territorial integrado','diagnostico-territorial-integrado.html'],['Inteligência territorial','centro-inteligencia.html']]],['Territórios',[['Atlas territorial','mapa.html'],['Bairros','bairros.html'],['Territórios CRAS','territorios.html'],['Rede da primeira infância','rede-primeira-infancia.html'],['Rede de educação infantil','rede-educacao-infantil.html'],['Catálogo de dados','catalogo-dados.html'],['Banco territorial','banco-territorial.html']]],['Planejamento',[['Matriz de ações e metas','matriz-acoes-metas.html'],['Alinhamento PMPI × PPA','ppa-alinhamento.html'],['Metas do PPA','ppa-metas-aproveitaveis.html'],['ODS e metas','ods-metas.html'],['Planejamento e orçamento','planejamento-orcamento.html']]],['Participação',[['Escutas e participação','participacao.html'],['Consulta pública','consulta-publica.html']]],['Governança',[['Memória e governança','memoria-governanca.html'],['Matriz de conformidade','conformidade-pmpi.html'],['Status da plataforma','status-plataforma.html']]]];
  function link(label,path){const a=document.createElement('a');a.textContent=label;a.href=url(path);if(new URL(a.href).pathname.replace(/\.html$/,'')===current)a.setAttribute('aria-current','page');return a;}
  const shell=document.createElement('div');shell.className='pmpi-institucional';
  const wrap=document.createElement('div');wrap.className='pmpi-wrap';shell.append(wrap);
  const brand=link('','index.html');brand.className='pmpi-brand';brand.innerHTML='<img alt="Brasão de Embu das Artes" width="54" height="60"><span><small class="pmpi-org">PREFEITURA DE EMBU DAS ARTES</small><strong>Observatório da Primeira Infância</strong><small>Plataforma Municipal de Inteligência Territorial • PMPI 2026–2035</small></span>';brand.querySelector('img').src=url('assets/institucional/brasao-embu-das-artes.png');wrap.append(brand);
  const nav=document.createElement('nav');nav.className='pmpi-nav';nav.setAttribute('aria-label','Navegação institucional');nav.append(link('Início','index.html'),link('Painel','painel-executivo.html'));
  groups.forEach(([label,links])=>{const d=document.createElement('details'),s=document.createElement('summary'),panel=document.createElement('div');s.textContent=label;panel.className='pmpi-dropdown';links.forEach(([l,p])=>panel.append(link(l,p)));d.append(s,panel);nav.append(d);d.addEventListener('toggle',()=>{if(d.open)nav.querySelectorAll('details[open]').forEach(o=>{if(o!==d)o.open=false;});});});wrap.append(nav);
+ nav.querySelectorAll("details").forEach(d=>{if(d.querySelector("[aria-current=page]"))d.querySelector("summary").classList.add("pmpi-active-group");});
  const old=document.querySelector('header .topbar,body > .topbar');const header=document.querySelector('body > header');
  if(old){old.before(shell);old.hidden=true;old.style.setProperty('display','none','important');}else if(header){header.prepend(shell);}else{document.body.prepend(shell);}
  document.addEventListener('click',e=>{if(!nav.contains(e.target))nav.querySelectorAll('details[open]').forEach(d=>d.open=false);});
