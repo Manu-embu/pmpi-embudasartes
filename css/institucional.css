@@ -20,3 +20,6 @@
 .pmpi-rodape-institucional strong{color:white}.pmpi-rodape-institucional a{color:#fff;text-decoration:underline;overflow-wrap:anywhere}.pmpi-rodape-institucional address{font-style:normal;margin:8px 0}.pmpi-rodape-institucional p{margin:8px 0}
 .pmpi-rodape-institucional .pmpi-footgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.pmpi-rodape-institucional .pmpi-footnote{border-top:1px solid #426576;padding-top:12px;font-size:12px}
 @media(max-width:720px){.pmpi-institucional .pmpi-nav{display:grid;grid-template-columns:1fr 1fr;gap:4px}.pmpi-nav .pmpi-dropdown{position:static;min-width:0}.pmpi-brand img{width:44px;height:50px}.pmpi-rodape-institucional .pmpi-footgrid{grid-template-columns:1fr}.pmpi-nav details{min-width:0}}
+
+.pmpi-nav summary.pmpi-active-group{font-weight:700;text-decoration:underline;text-underline-offset:4px}
+@media(min-width:721px){.pmpi-nav details:last-child .pmpi-dropdown{left:auto;right:0}}
