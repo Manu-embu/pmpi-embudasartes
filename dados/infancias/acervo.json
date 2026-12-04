@@ -1,0 +1,361 @@
+{
+  "ano": 2025,
+  "fonte": "SME — apresentações da tabulação PMPI, agosto a outubro de 2025",
+  "acervo": [
+    {
+      "id": "ESC-01",
+      "unidade": "São Gabriel",
+      "slides": 6,
+      "temas": [
+        "Lazer"
+      ],
+      "descricao": "Conhecimento de um parque arqueológico.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-02",
+      "unidade": "EM Pau Brasil",
+      "slides": 14,
+      "temas": [
+        "Lazer"
+      ],
+      "descricao": "Campos de futebol, parques, brinquedotecas e balé.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-03",
+      "unidade": "NEI Magali",
+      "slides": 13,
+      "temas": [
+        "Lazer",
+        "Bem-estar",
+        "Meio ambiente",
+        "Saneamento básico",
+        "Trânsito",
+        "Educação"
+      ],
+      "descricao": "Praça para andar de bicicleta e registros sobre o território.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-04",
+      "unidade": "NEI Isis Cristina",
+      "slides": 16,
+      "temas": [
+        "Educação",
+        "Lazer",
+        "Saúde",
+        "Segurança",
+        "Saneamento básico",
+        "Trânsito",
+        "Bem-estar"
+      ],
+      "descricao": "Transporte escolar, ensino integral, parques, UBS e segurança. Identificação corrigida pela SME.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-05",
+      "unidade": "NEI Capuava",
+      "slides": 18,
+      "temas": [
+        "Lazer",
+        "Bem-estar",
+        "Segurança",
+        "Saúde",
+        "Educação"
+      ],
+      "descricao": "Parques, quadras, biblioteca, iluminação e pavimentação.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-06",
+      "unidade": "EM Mikio Umeda",
+      "slides": 24,
+      "temas": [
+        "Educação",
+        "Lazer",
+        "Bem-estar",
+        "Trânsito",
+        "Segurança",
+        "Saúde",
+        "Saneamento básico"
+      ],
+      "descricao": "Parquinhos e registros sobre serviços e infraestrutura.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-07",
+      "unidade": "EM João Antonio",
+      "slides": 78,
+      "temas": [
+        "Lazer",
+        "Bem-estar",
+        "Meio ambiente",
+        "Saúde",
+        "Saneamento básico",
+        "Segurança",
+        "Trânsito",
+        "Educação",
+        "Outros temas"
+      ],
+      "descricao": "Moradia, árvores, enchentes, travessias seguras e brincadeiras.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-08",
+      "unidade": "EM Ipê",
+      "slides": 15,
+      "temas": [
+        "Lazer",
+        "Educação"
+      ],
+      "descricao": "Brinquedos nos parques escolares e nos bairros.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-09",
+      "unidade": "Creche Florestan Fernandes",
+      "slides": 9,
+      "temas": [
+        "Lazer",
+        "Educação",
+        "Saúde",
+        "Outros temas"
+      ],
+      "descricao": "Brinquedos adequados à idade, moradia, escolas e hospital.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-10",
+      "unidade": "EM Nilza Prestes",
+      "slides": 6,
+      "temas": [
+        "Lazer"
+      ],
+      "descricao": "Melhoria dos parques infantis.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-11",
+      "unidade": "EM Murillo",
+      "slides": 12,
+      "temas": [
+        "Lazer",
+        "Segurança",
+        "Meio ambiente"
+      ],
+      "descricao": "Conservação de brinquedos, limpeza e manutenção dos espaços.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-12",
+      "unidade": "EM Mauro Ferreira",
+      "slides": 21,
+      "temas": [
+        "Saúde",
+        "Lazer",
+        "Trânsito",
+        "Segurança",
+        "Meio ambiente",
+        "Bem-estar"
+      ],
+      "descricao": "Consultas médicas, coleta seletiva, pistas de bicicleta e convivência familiar sem celular.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-13",
+      "unidade": "EM Jatobá",
+      "slides": 20,
+      "temas": [
+        "Educação",
+        "Meio ambiente",
+        "Lazer",
+        "Bem-estar",
+        "Trânsito"
+      ],
+      "descricao": "Escola, comunidade, natureza e lazer em família.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-14",
+      "unidade": "EM Inês Cardoso",
+      "slides": 9,
+      "temas": [
+        "Lazer",
+        "Educação",
+        "Bem-estar"
+      ],
+      "descricao": "Amizades, brincadeiras, convivência familiar e escola dos sonhos.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-15",
+      "unidade": "Creche Madre Tereza",
+      "slides": 17,
+      "temas": [
+        "Lazer",
+        "Saúde",
+        "Educação",
+        "Saneamento básico",
+        "Segurança",
+        "Meio ambiente"
+      ],
+      "descricao": "Conservação de brinquedos, limpeza, saneamento e travessias.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-16",
+      "unidade": "Creche Kolping Ressaca",
+      "slides": 21,
+      "temas": [
+        "Bem-estar",
+        "Saneamento básico",
+        "Saúde",
+        "Trânsito",
+        "Lazer",
+        "Meio ambiente",
+        "Segurança"
+      ],
+      "descricao": "Pavimentação, calçadas, transporte, saneamento e atendimento na UBS.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-17",
+      "unidade": "Creche Isis Cristina",
+      "slides": 21,
+      "temas": [
+        "Lazer",
+        "Meio ambiente"
+      ],
+      "descricao": "Conservação ambiental, limpeza urbana, parques e quadras.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-18",
+      "unidade": "Creche Andrea Maria",
+      "slides": 21,
+      "temas": [
+        "Bem-estar",
+        "Lazer",
+        "Segurança",
+        "Trânsito",
+        "Saúde",
+        "Educação",
+        "Meio ambiente"
+      ],
+      "descricao": "Convivência familiar, educação, lazer, saúde e segurança.",
+      "ano": 2025
+    },
+    {
+      "id": "ESC-19",
+      "unidade": "EM Santo Antonio",
+      "slides": 2,
+      "temas": [
+        "Lazer"
+      ],
+      "descricao": "Parques e brincadeiras.",
+      "ano": 2025
+    }
+  ],
+  "vozes": [
+    {
+      "unidade": "EM João Antonio",
+      "tema": "Trânsito",
+      "texto": "Farol para atravessar sem medo",
+      "slide": 45
+    },
+    {
+      "unidade": "EM Murillo",
+      "tema": "Lazer",
+      "texto": "O parquinho está quebrado",
+      "slide": 2
+    },
+    {
+      "unidade": "EM João Antonio",
+      "tema": "Meio ambiente",
+      "texto": "Ter uma casinha na árvore do parquinho da escola",
+      "slide": 18
+    },
+    {
+      "unidade": "EM João Antonio",
+      "tema": "Bem-estar",
+      "texto": "Todos meus amigos deveriam ter casa bonita",
+      "slide": 13
+    }
+  ],
+  "producoes": [],
+  "tabulacao": {
+    "submissoes": 30,
+    "links": 600,
+    "descricoes": 255,
+    "temas": {
+      "Lazer": 192,
+      "Bem-estar": 79,
+      "Educação": 75,
+      "Meio ambiente": 68,
+      "Saúde": 49,
+      "Segurança": 45,
+      "Saneamento básico": 24,
+      "Trânsito": 23,
+      "Outros temas": 13,
+      "Não informado": 32
+    }
+  },
+  "familias": {
+    "respostas": 249,
+    "bairros": 43,
+    "grupos": [
+      {
+        "titulo": "Equipamentos declarados pelas famílias",
+        "itens": [
+          [
+            "Praças com brinquedos adequados",
+            72.3
+          ],
+          [
+            "Práticas esportivas",
+            30.5
+          ],
+          [
+            "Espaços culturais",
+            18.5
+          ]
+        ]
+      },
+      {
+        "titulo": "Convivência familiar: necessidades apontadas",
+        "itens": [
+          [
+            "Mais lazer e cultura no bairro",
+            75.9
+          ],
+          [
+            "Emprego mais próximo",
+            46.2
+          ],
+          [
+            "Transporte coletivo melhor",
+            39.4
+          ]
+        ]
+      },
+      {
+        "titulo": "Fatores de risco percebidos",
+        "itens": [
+          [
+            "Uso excessivo de telas",
+            57.4
+          ],
+          [
+            "Ausência dos pais",
+            41.8
+          ],
+          [
+            "Violência doméstica",
+            40.6
+          ]
+        ]
+      }
+    ]
+  }
+}
