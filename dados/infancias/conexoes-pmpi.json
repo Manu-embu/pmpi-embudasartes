@@ -1,0 +1,91 @@
+{
+  "versao": "8.8.1.5.3",
+  "natureza": "Correspondências técnicas propostas, não deliberadas",
+  "conexoes": [
+    {
+      "origem": "ESC-02",
+      "tema": "Lazer",
+      "evidencia": "Campos de futebol, parques, brinquedotecas e balé.",
+      "acoes": [
+        "CID-04",
+        "CUL-01"
+      ]
+    },
+    {
+      "origem": "ESC-04",
+      "tema": "Educação",
+      "evidencia": "Ensino integral mencionado na síntese escolar.",
+      "acoes": [
+        "EDU-02"
+      ]
+    },
+    {
+      "origem": "ESC-04",
+      "tema": "Saúde",
+      "evidencia": "UBS mencionada na síntese escolar.",
+      "acoes": [
+        "SAU-01"
+      ]
+    },
+    {
+      "origem": "ESC-07",
+      "tema": "Trânsito",
+      "evidencia": "Travessias seguras.",
+      "acoes": [
+        "CID-01",
+        "CID-03"
+      ]
+    },
+    {
+      "origem": "ESC-07",
+      "tema": "Meio ambiente",
+      "evidencia": "Árvores e enchentes.",
+      "acoes": [
+        "CID-05",
+        "CID-09"
+      ]
+    },
+    {
+      "origem": "ESC-11",
+      "tema": "Lazer",
+      "evidencia": "Conservação de brinquedos e manutenção de espaços.",
+      "acoes": [
+        "CID-04"
+      ]
+    },
+    {
+      "origem": "ESC-12",
+      "tema": "Bem-estar",
+      "evidencia": "Convivência familiar sem celular.",
+      "acoes": [
+        "INT-03",
+        "SOC-06"
+      ]
+    },
+    {
+      "origem": "ESC-16",
+      "tema": "Saneamento básico",
+      "evidencia": "Saneamento mencionado no levantamento escolar.",
+      "acoes": [
+        "CID-09"
+      ]
+    },
+    {
+      "origem": "ESC-08",
+      "tema": "Lazer",
+      "evidencia": "Brinquedos em parques escolares e nos bairros.",
+      "acoes": [
+        "EDU-03",
+        "CID-04"
+      ]
+    },
+    {
+      "origem": "ESC-14",
+      "tema": "Bem-estar",
+      "evidencia": "Convivência familiar e amizades.",
+      "acoes": [
+        "SOC-06"
+      ]
+    }
+  ]
+}
