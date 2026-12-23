@@ -186,7 +186,7 @@
       "publicar_home": true,
       "visualizacao": "cartao",
       "pagina": "saude",
-      "nota": "Foram 16 óbitos evitáveis entre 32 óbitos infantis em 2024."
+      "nota": "Foram 16 óbitos evitáveis entre 32 óbitos infantis em 2024. A média de 2020 a 2025 é 63%."
     },
     {
       "codigo": "SAU-19",
@@ -224,8 +224,8 @@
       "nome": "Percentual de nascimentos com baixo peso",
       "nome_curto": "Baixo peso ao nascer",
       "definicao": "Percentual de nascidos vivos com peso inferior a 2.500 gramas.",
-      "valor": 10.31,
-      "valor_formatado": "10,31%",
+      "valor": 10.13,
+      "valor_formatado": "10,13%",
       "unidade": "%",
       "ano_base": 2024,
       "fonte_apresentada": "Diagnóstico por território – Fundação Maria Cecilia Souto Vidigal",
@@ -244,7 +244,7 @@
       "publicar_home": false,
       "visualizacao": "linha",
       "pagina": "saude",
-      "nota": "Foram 325 nascimentos com baixo peso em 2024."
+      "nota": "Foram 325 nascimentos com baixo peso entre 3.209 nascidos vivos em 2024."
     },
     {
       "codigo": "SAU-20",
@@ -316,7 +316,7 @@
       "valor": 72.3,
       "valor_formatado": "72,3%",
       "unidade": "%",
-      "ano_base": 2026,
+      "ano_base": 2025,
       "fonte_apresentada": "Pesquisa PMPI — Como Deveria Ser o Mundo",
       "fonte_primaria": "Formulário municipal",
       "secretaria_responsavel": "Cultura, Esportes e Obras",
@@ -337,13 +337,13 @@
       "codigo": "PAR-08",
       "eixo": "Crianças e Famílias",
       "tema": "Fatores de risco percebidos",
-      "nome": "Uso excessivo de telas como fator de risco",
-      "nome_curto": "Uso excessivo de telas",
+      "nome": "Responsáveis que citam telas como fator de risco",
+      "nome_curto": "Responsáveis que citam telas como risco",
       "definicao": "Percentual de responsáveis que apontaram o uso excessivo de telas como fator de risco ao desenvolvimento.",
       "valor": 57.4,
       "valor_formatado": "57,4%",
       "unidade": "%",
-      "ano_base": 2026,
+      "ano_base": 2025,
       "fonte_apresentada": "Pesquisa PMPI — Como Deveria Ser o Mundo",
       "fonte_primaria": "Formulário municipal",
       "secretaria_responsavel": "Comissão Intersetorial",

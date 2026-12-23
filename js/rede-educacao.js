@@ -9,7 +9,8 @@ async function iniciarRede() {
   document.querySelector("#kpi-total").textContent = fmt.format(dados.resumo.total_unidades);
   document.querySelector("#kpi-diretas").textContent = fmt.format(dados.resumo.diretas);
   document.querySelector("#kpi-conveniadas").textContent = fmt.format(dados.resumo.conveniadas);
-  document.querySelector("#kpi-atendimentos").textContent = fmt.format(dados.resumo.atendimentos);
+  document.querySelector("#kpi-matriculas").textContent = fmt.format(dados.resumo.matriculas_censo_escolar_2025);
+  document.querySelector("#soma-atendimentos").textContent = fmt.format(dados.resumo.atendimentos);
   document.querySelector("#kpi-espera").textContent = fmt.format(dados.resumo.unidades_com_lista_espera);
 
   const filtroRede = document.querySelector("#filtro-rede");

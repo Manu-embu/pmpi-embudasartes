@@ -153,7 +153,7 @@ Cada indicador deverá possuir, sempre que possível:
 
 - **Definição:** nascimentos com peso inferior a 2.500 g.
 - **Fonte:** SINASC.
-- **Linha de base provisória:** 10,31% e 325 nascimentos em 2024.
+- **Linha de base provisória:** 10,13% (325 de 3.209 nascidos vivos) em 2024.
 - **Visualização:** série histórica e recorte por raça/cor.
 - **Página:** Saúde e Nutrição > Nascimento.
 
@@ -733,7 +733,7 @@ Cada indicador deverá possuir, sempre que possível:
 - **Temas:** saúde, escola, lazer, transporte, trabalho, proteção e convivência.
 - **Visualização:** barras, nuvem temática e citações.
 
-## PAR-08 — Uso excessivo de telas
+## PAR-08 — Responsáveis que citam telas como fator de risco
 
 - **Fonte:** pesquisa PMPI.
 - **Linha de base provisória:** 57,4%.
@@ -887,7 +887,7 @@ A primeira versão pública não precisa conter todo o inventário. Recomenda-se
 9. Aleitamento materno.
 10. Notificações de violência.
 11. Famílias que pedem mais lazer no bairro.
-12. Famílias que indicam uso excessivo de telas.
+12. Responsáveis que citam telas como fator de risco.
 
 ---
 
