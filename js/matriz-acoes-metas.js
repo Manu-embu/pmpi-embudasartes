@@ -98,7 +98,11 @@ function carregarGudaConsolidado(){
       limpar();
       if(!resp || !resp.ok || !Array.isArray(resp.consolidado)){mamGudaEstado="erro";return resolve();}
       // Uma sessão de teste entra na média do consolidado; enquanto existir, a nota não é publicada.
-      const temTeste=(resp.sessoes||[]).some(x=>Object.values(x).some(v=>typeof v==="string"&&CFG_MATRIZ.sessaoDeTeste.test(v)));
+      // Avaliações de uma sessão já apagada também contam: aí o consolidado cita mais oficinas do que as registradas.
+      const sessoes=resp.sessoes||[];
+      const citaTeste=[...sessoes,...(resp.justificativas||[])].some(x=>Object.values(x).some(v=>typeof v==="string"&&CFG_MATRIZ.sessaoDeTeste.test(v)));
+      const sobraAvaliacao=resp.consolidado.some(x=>Number(x.n_sessoes)>sessoes.length);
+      const temTeste=citaTeste||sobraAvaliacao;
       mamGudaPorCodigo={};
       resp.consolidado.forEach(x=>mamGudaPorCodigo[x.codigo]=x);
       mamGudaEstado=temTeste?"teste":"ok";
